@@ -13,16 +13,6 @@
 
 ---
 
-## Executive Summary
-
-Instead of just running plain `SELECT * FROM table`, this project breaks down how a digital media store actually makes money, retains top listeners, and cleans up catalog clutter. 
-
-### Key Takeaways (Real Business Value):
-* 🌍 **Global Footprint Hits Different:** Top revenue streams are heavily concentrated in 3 regions (USA, Canada, Brazil). Secondary markets need localized promos ASAP.
-* 🎸 **Rock is Still Goated:** Rock & Metal carry volume sales, but niche genres drive higher average spend per transaction.
-* 💸 **Whales & VIP Listeners:** Top-tier spenders drive the majority of margin—re-engagement automations are needed before they churn.
-
----
 
 ## 🛠️ The Tech Stack (No Cap)
 
