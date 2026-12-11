@@ -385,7 +385,7 @@ If you find this project useful, feel free to ⭐ the repository!
 ├── music data schema.pdf       # Database ERD/Schema visual
 ├── README.md                   # You are here!
 └── music-store-banner.png           
-
+```
 
 ## 👨‍💻 Author
 
