@@ -403,7 +403,4 @@ B.Tech in CSE (Data Science)
 <a href="mailto:sailakshmirajulapati@gmail.com" target="_blank">
   <img src="https://img.icons8.com/color/48/gmail-new.png" width="32" height="32" alt="Gmail" />
 </a>
-&nbsp;&nbsp;
-<a href="tel:+917981465413">
-  <img src="https://img.icons8.com/color/48/phone.png" width="32" height="32" alt="Contact" />
-</a>
+
